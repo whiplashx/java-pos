@@ -9,5 +9,5 @@ public class PosJavaApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(PosJavaApplication.class, args);
 	}
-
+	
 }
